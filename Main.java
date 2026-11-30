@@ -33,7 +33,7 @@ public class Main {
         }
         System.out.println("The Average is :" + sum / numbers_Q2.length);
 
-
+// برنت هنا : 
         // Q3 :
 
         int Number_Q3[] = {20,30,40};
@@ -65,7 +65,7 @@ public class Main {
 
         System.out.println("New array after swapping the first and last elements: " + Arrays.toString(newArray));
 
-
+// هنا عدل الاري مختلف.
 
 
         //Q5
